@@ -1,0 +1,134 @@
+.container {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* TABLE (DESKTOP) */
+.tableWrapper {
+  overflow-x: auto;
+  background: #111827;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.th {
+  background: #0f172a;
+  padding: 14px;
+  text-align: left;
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+.td {
+  padding: 14px;
+  border-bottom: 1px solid #1f2937;
+}
+
+.tr:hover {
+  background: #0f172a;
+}
+
+.coin {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.coin img {
+  width: 24px;
+  height: 24px;
+}
+
+.symbol {
+  font-size: 12px;
+  color: #6b7280;
+  margin-left: 5px;
+}
+
+/* LIVE ANIMATIONS */
+.up {
+  color: #22c55e;
+  animation: pulse 0.4s ease;
+}
+
+.down {
+  color: #ef4444;
+  animation: shake 0.4s ease;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-3px); }
+  50% { transform: translateX(3px); }
+  75% { transform: translateX(-2px); }
+  100% { transform: translateX(0); }
+}
+
+/* MOBILE CARDS */
+.mobileList {
+  display: none;
+}
+
+.card {
+  background: #111827;
+  padding: 14px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.img {
+  width: 28px;
+  height: 28px;
+}
+
+.name {
+  font-weight: bold;
+}
+
+.symbolMobile {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.price {
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .table {
+    display: none;
+  }
+
+  .mobileList {
+    display: block;
+  }
+}
